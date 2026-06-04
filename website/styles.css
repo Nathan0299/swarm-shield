@@ -1,0 +1,284 @@
+:root {
+    /* Apple's pure black & stark contrast */
+    --bg-primary: #000000;
+    /* Claude's dark variant but sharper */
+    --bg-secondary: #0a0a0a;
+    /* BMW's pure white for text */
+    --text-main: #ffffff;
+    /* Claude's ring border color but in high-tech context */
+    --border-color: rgba(255, 255, 255, 0.15);
+    /* Clay's vivid swatch concept applied to a futuristic security context */
+    --accent-neon: #00f0ff; 
+    --accent-warm: #ff3366;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    /* Apple's body font stack but with Claude's relaxed line-height */
+    font-family: "SF Pro Text", "Inter", -apple-system, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+    letter-spacing: -0.02em;
+    overflow-x: hidden;
+}
+
+/* BMW: Zero border radius globally */
+.sharp-edge {
+    border-radius: 0 !important;
+}
+
+/* Navigation - Apple's glassmorphism meets BMW's strict geometry */
+.nav-bar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1000;
+}
+
+.nav-brand {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-main);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-brand::before {
+    content: '';
+    display: block;
+    width: 12px;
+    height: 12px;
+    background: var(--accent-neon);
+    /* Clay's playful shadow on a serious element */
+    box-shadow: 3px 3px 0px rgba(0, 240, 255, 0.4);
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+/* BMW's weight 900 for nav links */
+.nav-link {
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--text-main);
+}
+
+/* Layout - Apple's full viewport rhythm */
+.section-hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 40px 60px;
+    position: relative;
+}
+
+/* Typography - The Fusion */
+/* Apple's scale + BMW's uppercase + Clay's extreme negative tracking */
+.hero-title {
+    font-size: clamp(60px, 8vw, 120px);
+    font-weight: 300; /* BMW Light Display */
+    text-transform: uppercase;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    margin-bottom: 24px;
+    max-width: 1200px;
+}
+
+/* Claude's editorial serif inserted as an elite contrast */
+.hero-title-italic {
+    font-family: "Georgia", serif;
+    font-weight: 400;
+    font-style: italic;
+    text-transform: lowercase;
+    color: var(--accent-neon);
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #888;
+    max-width: 600px;
+    margin-bottom: 48px;
+    /* Space Mono from Clay for technical clarity */
+    font-family: "Space Mono", monospace;
+    letter-spacing: -0.02em;
+}
+
+/* Buttons - Claude's Ring Shadow + Clay's Hard Offset Hover + BMW's Sharp Corners */
+.btn-container {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 16px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    background: transparent;
+    color: var(--text-main);
+    border: none;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* BMW 0 radius */
+    border-radius: 0;
+    /* Claude ring shadow */
+    box-shadow: inset 0 0 0 1px var(--border-color);
+}
+
+.btn-primary {
+    background: var(--text-main);
+    color: var(--bg-primary);
+    box-shadow: none;
+}
+
+.btn:hover {
+    /* Clay's playful interaction */
+    transform: translateY(-4px);
+}
+
+.btn-primary:hover {
+    /* Clay's hard offset shadow but in cyberpunk neon */
+    box-shadow: -6px 6px 0px var(--accent-neon);
+}
+
+.btn-secondary:hover {
+    box-shadow: inset 0 0 0 1px var(--text-main), -6px 6px 0px var(--accent-warm);
+    background: var(--bg-primary);
+}
+
+/* The Code Showcase - Apple's physical object presentation + Claude's warm parchment logic (inverted for dark mode) */
+.showcase-wrapper {
+    margin-top: 80px;
+    width: 100%;
+    max-width: 1000px;
+    position: relative;
+}
+
+/* Claude's subtle border containment */
+.code-window {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    text-align: left;
+    position: relative;
+    z-index: 2;
+    /* BMW zero radius */
+    border-radius: 0;
+}
+
+/* Clay's hard background shadow offset */
+.code-window::after {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: -12px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--accent-neon);
+    z-index: -1;
+    transition: transform 0.4s ease;
+}
+
+.code-window:hover::after {
+    transform: translate(-4px, 4px);
+}
+
+.code-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.code-content {
+    font-family: "Space Mono", monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #ddd;
+    white-space: pre-wrap;
+}
+
+.code-keyword { color: var(--accent-warm); }
+.code-string { color: var(--accent-neon); }
+.code-comment { color: #555; }
+
+/* Claude's Section Rhythm */
+.section-features {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+    padding: 120px 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    /* Border grid trick */
+    background-color: var(--border-color); 
+}
+
+.feature-card {
+    background: var(--bg-primary);
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feature-title {
+    /* Claude's editorial serif in a feature card */
+    font-family: "Georgia", serif;
+    font-weight: 400;
+    font-size: 32px;
+    color: var(--text-main);
+    line-height: 1.1;
+}
+
+.feature-desc {
+    font-size: 16px;
+    color: #888;
+}

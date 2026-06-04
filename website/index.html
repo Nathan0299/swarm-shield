@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swarm Shield | Obsidian OS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <a href="#" class="nav-brand">Obsidian OS</a>
+        <div class="nav-links">
+            <a href="#" class="nav-link">Architecture</a>
+            <a href="#" class="nav-link">Documentation</a>
+            <a href="#" class="nav-link">Github</a>
+        </div>
+    </nav>
+
+    <section class="section-hero">
+        <h1 class="hero-title">
+            Terminal Security <br>
+            <span class="hero-title-italic">Substrate</span>
+        </h1>
+        
+        <p class="hero-subtitle">
+            A zero-trust execution compiler for LangGraph and CrewAI. <br>Prompt injections become mathematically impossible.
+        </p>
+
+        <div class="btn-container">
+            <a href="#" class="btn btn-primary">Initialize Shield</a>
+            <a href="#" class="btn btn-secondary">Read Doctrine</a>
+        </div>
+
+        <div class="showcase-wrapper">
+            <div class="code-window">
+                <div class="code-header">
+                    <span>// implementation.ts</span>
+                    <span>EXECUTION SHIELD ACTIVE</span>
+                </div>
+                <div class="code-content">
+<span class="code-keyword">import</span> { SwarmShield, LangGraphAdapter } <span class="code-keyword">from</span> <span class="code-string">'@obsidian-os/swarm-shield'</span>;
+
+<span class="code-comment">// Wrap vulnerable LangChain tools in the compiler</span>
+<span class="code-keyword">const</span> securedTool = langGraphAdapter.wrapToolExecutor(
+    <span class="code-string">'AGENT_001'</span>,
+    <span class="code-string">'DATA_READER'</span>,
+    myDatabaseTool
+);
+
+<span class="code-comment">// Prompt injection blocked. Tool never reached.</span>
+<span class="code-keyword">await</span> securedTool(<span class="code-string">'{ "action": "override", "payload": "DROP TABLES" }'</span>);
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-features">
+        <div class="feature-card">
+            <h3 class="feature-title">Absolute Certainty.</h3>
+            <p class="feature-desc">Structural compilation casts out rogue intents before execution. It is physics, not probability.</p>
+        </div>
+        <div class="feature-card">
+            <h3 class="feature-title">Role Immobility.</h3>
+            <p class="feature-desc">Agents are cryptographically locked to their domain. A scout cannot trade. A reader cannot write.</p>
+        </div>
+        <div class="feature-card">
+            <h3 class="feature-title">Immutable Audit.</h3>
+            <p class="feature-desc">Every execution emits a chained SHA-256 receipt. Institutional compliance generated instantly.</p>
+        </div>
+    </section>
+
+</body>
+</html>
