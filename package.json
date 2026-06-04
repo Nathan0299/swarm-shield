@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-swarm-shield",
+  "name": "@obsidian-os/swarm-shield",
   "version": "0.1.0",
   "main": "dist/index.js",
   "scripts": {
